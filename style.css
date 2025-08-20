@@ -1,0 +1,297 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 140px; 
+}
+
+section {
+  scroll-margin-top: 140px;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.6;
+  background-color: #5b5781;
+  color: white;
+}
+
+header {
+  text-align: center;
+  padding: 60px 20px; 
+  background-color: #2a0344;
+}
+
+
+.menu-interativo a {
+  padding: 8px 15px;
+  color: white;
+  background-color: transparent;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s, color 0.3s;
+  color: white;
+
+
+}
+
+.menu-interativo ul {
+display: flex;
+justify-content: center;
+gap: 30px;
+list-style: none;
+padding: 0%;
+margin: 0%;
+
+
+
+
+opacity: 0.8;
+position: fixed;
+top: 0;
+left: 0%;
+width: 100%;
+background: #2a0344;
+z-index: 1000;
+
+}
+
+.menu-interativo ul li {
+ border-bottom: 2px solid green; 
+
+}
+
+.menu-interativo a:hover {
+  background-color: white;
+  color: #2a0344;
+  
+  
+}
+
+.foto-perfil {
+  width: 200px;  
+  height: 200px; 
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid white; 
+  margin-bottom: 25px;
+
+}
+
+section {
+  background-color: #362e61;
+  padding: 20px;
+  margin: 30px 0;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.icones-redes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.icones-redes a {
+  padding: 10px 20px;
+  color: white;
+  background-color: transparent;
+  border: 2px solid white;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s, color 0.3s;
+}
+
+.icones-redes img {
+  width: 70px;       
+
+}
+
+
+
+.icones-redes a:hover {
+  background-color: white;
+  color: #2a0344;
+}
+
+.logo-footer {
+  width: 120px;
+  margin-top: 25px;
+  margin: 10px;
+  filter: brightness(0) invert(1);
+  opacity: 0.8;
+  transition: opacity 0.3s ease;
+}
+
+.logo-footer:hover {
+  opacity: 1;
+}
+
+/* Carrossel ABA CERTIFICADOS */
+#certificados {
+  text-align: left;
+  padding: 20px;
+}
+
+.carousel {
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.carousel__viewport {
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.carousel__track {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.carousel__slide {
+  min-width: 100%;
+}
+
+.carousel__slide img {
+  width: 100%;
+  display: block;
+  border-radius: 10px;
+}
+
+.carousel__btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.5);
+  color: #fff;
+  border: 0;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.carousel__btn:hover {
+  background: rgba(0,0,0,0.8);
+}
+
+.prev {
+  display: none;
+}
+
+
+.carousel__btn.prev {
+  left: 10px;
+}
+
+.carousel__btn.next {
+  right: 10px;
+}
+
+/* Carrossel da aba SOBRE */
+.sobre-carousel {
+  max-width: 600px;
+  margin: 20px auto;
+  margin-top: 40px;
+}
+
+.sobre-carousel .carousel__slide {
+  display: flex;
+  justify-content: center;   
+  align-items: center;       
+}
+
+.sobre-carousel .carousel__slide img {
+  max-height: 400px;  
+  max-width: 100%;     
+  object-fit: contain; 
+}
+
+#projetos {
+  text-align: start;
+  padding: 20px 20px;
+}
+
+.projeto {
+  margin-bottom: 40px;
+}
+
+.projeto img {
+  width: 30%;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+
+
+.projeto a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 20px;
+  background: #4a148c;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+}
+
+.projeto a:hover {
+  background: #7b1fa2;
+}
+
+.logos-habilidades {
+  display: flex;
+  justify-content: center;  
+  gap: 50px;                
+  margin-top: 60px;         
+}
+
+.logos-habilidades img {
+  width: 80px;   
+  height: auto;  
+  transition: transform 0.3s ease;
+}
+
+.logos-habilidades img:hover {
+  transform: scale(1.1);  
+}
+
+
+@media (max-width: 768px) {
+  nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; 
+    padding: 0;
+    margin: 0;
+    list-style: none;
+  }
+
+  nav ul li {
+    margin: 2px 6px; 
+    border-bottom: 2px solid green; 
+  }
+
+  nav ul li a {
+    text-decoration: none; 
+    color: white; 
+    font-weight: bold;
+    padding: 2px 0; 
+  
+  }
+
+
+  body {
+    padding-top: 89px; 
+  }
+
+  
+}
+
+
